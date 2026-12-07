@@ -1,79 +1,66 @@
-# José Alberto Molina Abellán · eker &nbsp;<a href="https://www.eker.es"><img src="assets/eker_logo.svg" height="28" align="top" alt="Logo eker" /></a>
-### Desarrollador de Software · Kotlin / KMP & Full-Stack · Creador de AlarmGest, Entreturno y Biotopo
+# José Alberto Molina Abellán · eker
+### Desarrollador de Software · Full-Stack, Kotlin Multiplatform & Swift
 
 <p align="left">
-  <a href="https://www.eker.es"><img src="assets/web.svg" width="20" height="20" align="top" alt="Web" />&nbsp;<b>eker.es</b></a>
+  <a href="https://www.eker.es"><img src="assets/web.svg" width="18" height="18" align="top" alt="Web" />&nbsp;<b>eker.es</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/josealbertomolina/"><img src="assets/linkedin.svg" width="20" height="20" align="top" alt="LinkedIn" />&nbsp;<b>LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/josealbertomolina/"><img src="assets/linkedin.svg" width="18" height="18" align="top" alt="LinkedIn" />&nbsp;<b>LinkedIn</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://x.com/jamaeker"><img src="assets/x.svg" width="20" height="20" align="top" alt="X" />&nbsp;<b>@jamaeker</b></a>
+  <a href="https://x.com/jamaeker"><img src="assets/x.svg" width="18" height="18" align="top" alt="X" />&nbsp;<b>@jamaeker</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.instagram.com/jama.eker/"><img src="assets/instagram.svg" width="20" height="20" align="top" alt="Instagram" />&nbsp;<b>@jama.eker</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="mailto:jama@eker.es"><img src="assets/email.svg" width="20" height="20" align="top" alt="Email" />&nbsp;<b>jama@eker.es</b></a>
+  <a href="mailto:jama@eker.es"><img src="assets/email.svg" width="18" height="18" align="top" alt="Email" />&nbsp;<b>jama@eker.es</b></a>
 </p>
 
 ---
 
-### 🧭 Sobre Mí & Filosofía
+### Sobre mí
 
-> *«No separar al programador de la persona.»*  
-> Quienes programamos somos personas completas: nuestra historia vital determina cómo afrontamos las dificultades, cómo diseñamos arquitecturas y qué nos mueve a mejorar cada día.
+Soy **José Alberto Molina Abellán** (**`eker`**), Técnico Superior en Desarrollo de Aplicaciones Web (DAW). Antes de dedicarme por completo al desarrollo trabajé durante **más de 10 años coordinando equipos en una Central Receptora de Alarmas (CRA)** en un entorno operativo 24/7.
 
-Hola, soy **José Alberto Molina Abellán** (en la comunidad me encontrarás como **`eker`** o **`jamaeker`**). Durante **10 años coordiné equipos en un entorno crítico 24/7 dentro de una Central Receptora de Alarmas (CRA)**, y hoy diseño, programo y despliego plataformas **SaaS multi-tenant** de principio a fin combinando desarrollo **Full-Stack** (Vue 3, Astro 5, TypeScript, Tailwind CSS y PostgreSQL / Supabase con Row Level Security) y **aplicaciones móviles nativas Android/iOS con Kotlin Multiplatform (KMP) y Compose Multiplatform**.
-
-Mi dedicación de lleno al desarrollo de software nace de una profunda convicción vital: tras tres años de enfermedad y el fallecimiento de mi mujer, **Silvia**, en marzo a causa del cáncer, asumí el reto más importante de mi vida al frente de casa criando en solitario a **nuestro hijo** como **familia monoparental**. Aposté por construir un futuro propio con un oficio que me apasiona y que me permite conciliar y estar presente cada día viendo crecer a mi hijo.
+Esa experiencia directa sobre el terreno guía lo que construyo hoy: plataformas **SaaS multi-tenant** de principio a fin y **aplicaciones nativas/multiplataforma** pensadas para uso real, con foco en arquitectura sólida, funcionamiento *offline-first* y software sin complejidad innecesaria.
 
 ---
 
-### 🚀 Proyectos
+### Productos
 
-* <a href="https://alarmgest.es"><img src="assets/alarmgest_logo_pequeno.svg" width="22" height="22" align="top" alt="Logo de AlarmGest" /></a> [**AlarmGest**](https://alarmgest.es) · Software de gestión para instaladoras de alarmas y CCTV, con app móvil para técnicos que funciona sin cobertura *(Web + Android/iOS en KMP)*. 👉 [Demo](https://app.alarmgest.es/login?demo)
+#### SaaS B2B
+* <a href="https://alarmgest.es"><img src="assets/alarmgest_logo_pequeno.svg" width="20" height="20" align="top" alt="AlarmGest" /></a> [**AlarmGest**](https://alarmgest.es) — Software de gestión para empresas instaladoras de alarmas y CCTV, con app móvil *offline-first* para técnicos *(Web + Android/iOS en KMP)*. · [Demo](https://app.alarmgest.es/login?demo)
+* <a href="https://entreturno.es"><img src="assets/entreturno_logo_pequeno.svg" width="20" height="20" align="top" alt="Entreturno" /></a> [**Entreturno**](https://entreturno.es) — Relevo de turnos, parte de novedades y registro de jornada para equipos 24/7 *(Web + Android/iOS en KMP)*. · [Demo](https://app.entreturno.es/login?demo)
 
-* <a href="https://entreturno.es"><img src="assets/entreturno_logo_pequeno.svg" width="22" height="22" align="top" alt="Logo de Entreturno" /></a> [**Entreturno**](https://entreturno.es) · El parte de novedades y tareas que sí llega al siguiente turno, en operaciones 24/7. 👉 [Demo](https://app.entreturno.es/login?demo)
-
-* <a href="https://biotopo.tech"><img src="assets/biotopo_logo_pequeno.svg" width="22" height="22" align="top" alt="Logo de Biotopo" /></a> [**Biotopo**](https://biotopo.tech) · Cuaderno de campo para acuarios, terrarios y hormigueros: habitantes, parámetros y recordatorios de cuidados *(Android/iOS en KMP)*.
-
----
-
-### 🌟 ekerWeb · Código y Vida
-
-Mi casa digital es <a href="https://www.eker.es"><img src="assets/eker_logo.svg" height="20" align="top" alt="eker" /></a> [**ekerWeb (`www.eker.es`)**](https://www.eker.es), mi portfolio técnico y blog personal construido con **Astro 5** y TypeScript, articulado en torno a tres pilares:
-
-- 🌱 **Familia Monoparental & Conciliación:** Cómo nos organizamos mi hijo y yo en el día a día, realidades legales y administrativas, conciliación y lo bonito de verle crecer estando presente.
-- 🕯️ **El Cáncer de Silvia y su Memoria:** Los tres años de enfermedad de mi mujer, Silvia, contados en primera persona con honestidad y serenidad: lo que vivimos y su recuerdo permanente.
-- 💻 **Programación & Producto:** Por qué programo, cómo construyo mis propios SaaS y las decisiones técnicas y de arquitectura que voy tomando en producción.
+#### Apps propias
+* <a href="https://biotopo.tech"><img src="assets/biotopo_logo_pequeno.svg" width="20" height="20" align="top" alt="Biotopo" /></a> [**Biotopo**](https://biotopo.tech) — Cuaderno de campo sin cuenta ni suscripción para acuarios, terrarios, paludarios y hormigueros *(Android/iOS en KMP)*.
+* <a href="https://www.eker.es/pomomichi"><img src="assets/pomomichi_logo.png" width="20" height="20" align="top" alt="Pomomichi" /></a> [**Pomomichi**](https://www.eker.es/pomomichi) — Temporizador de concentración con diario de tareas en la barra de menús de macOS *(Swift / SwiftUI)*.
+* <a href="https://www.eker.es/centesimas"><img src="assets/centesimas_logo.png" width="20" height="20" align="top" alt="Centésimas" /></a> [**Centésimas**](https://www.eker.es/centesimas) — Juego de precisión con cronómetro retro de 1 a 4 jugadores en un solo dispositivo *(Android/iOS)*.
+* [**HapeMerka**](https://www.eker.es/proyectos) — Aplicación web de código abierto para intercambio de vestuario en asociaciones.
 
 ---
 
-### 🛠️ Stack Técnico de Cabecera
+### Stack técnico
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="32" height="32" alt="Kotlin" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="32" height="32" alt="Android" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" width="32" height="32" alt="iOS" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="Vue" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="32" height="32" alt="Astro" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="30" height="30" alt="Kotlin" title="Kotlin / KMP" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="30" height="30" alt="Android" title="Android" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="30" height="30" alt="Swift" title="Swift / SwiftUI" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="30" height="30" alt="Vue 3" title="Vue 3" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="30" height="30" alt="Astro" title="Astro" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="30" height="30" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="30" height="30" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg" width="30" height="30" alt="Bun" title="Bun" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="30" height="30" alt="Supabase" title="Supabase" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git" />
 </p>
 
----
-
-### 📬 Contacto y Redes
-
-Si quieres conversar sobre arquitectura de **SaaS**, proyectos en **Kotlin/KMP**, desarrollo **Full-Stack**, soluciones para **seguridad electrónica y turnos 24/7** o compartir vivencias sobre **monoparentalidad**:
-
-- <img src="assets/web.svg" width="18" height="18" align="top" alt="Web" /> **Web y Blog:** [eker.es](https://www.eker.es)
-- <img src="assets/linkedin.svg" width="18" height="18" align="top" alt="LinkedIn" /> **LinkedIn:** [José Alberto Molina Abellán](https://www.linkedin.com/in/josealbertomolina/)
-- <img src="assets/x.svg" width="18" height="18" align="top" alt="X" /> **X (Twitter):** [@jamaeker](https://x.com/jamaeker)
-- <img src="assets/instagram.svg" width="18" height="18" align="top" alt="Instagram" /> **Instagram:** [@jama.eker](https://www.instagram.com/jama.eker/)
-- <img src="assets/github.svg" width="18" height="18" align="top" alt="GitHub" /> **GitHub:** [@jamaeker](https://github.com/jamaeker)
-- <img src="assets/email.svg" width="18" height="18" align="top" alt="Email" /> **Email:** [jama@eker.es](mailto:jama@eker.es)
+- **Backend y datos:** PostgreSQL, Supabase (Auth, RPC, RLS), Bun, Node.js, API REST, arquitecturas multi-tenant y despliegue con Docker / Dokploy.
+- **Web y móvil:** Vue 3, Astro, TypeScript, Tailwind CSS, Kotlin Multiplatform (KMP / Compose Multiplatform) y Swift / SwiftUI (macOS).
 
 ---
-<sub><i>«Mi hijo y la memoria de Silvia me dieron el motivo para no rendirme nunca.»</i></sub>
+
+### Contacto
+
+- <img src="assets/web.svg" width="16" height="16" align="top" alt="Web" /> **Web:** [eker.es](https://www.eker.es)
+- <img src="assets/linkedin.svg" width="16" height="16" align="top" alt="LinkedIn" /> **LinkedIn:** [José Alberto Molina Abellán](https://www.linkedin.com/in/josealbertomolina/)
+- <img src="assets/x.svg" width="16" height="16" align="top" alt="X" /> **X:** [@jamaeker](https://x.com/jamaeker)
+- <img src="assets/email.svg" width="16" height="16" align="top" alt="Email" /> **Email:** [jama@eker.es](mailto:jama@eker.es)
